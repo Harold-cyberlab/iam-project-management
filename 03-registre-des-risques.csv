@@ -1,0 +1,9 @@
+ID,Risque,Catégorie,Probabilité,Impact,Criticité,Mesure de mitigation,Responsable,Statut
+R1,Rejet du MFA par les utilisateurs,Humain,Élevée,Élevé,Critique,"Communication amont, formation, déploiement progressif, support dédié",Référent changement,Ouvert
+R2,Incompatibilité SSO avec une application ancienne,Technique,Moyenne,Élevé,Élevé,"Étude de compatibilité en amont, solution de repli (proxy d'auth)",Architecte sécu,Ouvert
+R3,Interruption de service pendant la bascule,Technique,Faible,Critique,Élevé,"Bascule par vagues, fenêtres de maintenance, plan de rollback",Ing. IAM,Ouvert
+R4,Dépassement du budget,Financier,Moyenne,Moyen,Moyen,"Suivi budgétaire mensuel, provision pour aléas 10 %",Chef de projet,Ouvert
+R5,Retard de livraison du prestataire,Planning,Moyenne,Élevé,Élevé,"Jalons contractuels, points de suivi hebdomadaires",Chef de projet,Ouvert
+R6,Mauvaise qualité des données d'annuaire,Données,Élevée,Moyen,Élevé,Nettoyage et dé-doublonnage de l'annuaire avant synchronisation,Ing. IAM,Ouvert
+R7,Non-conformité RGPD des traitements,Conformité,Faible,Critique,Élevé,"Revue DPO, minimisation des données, registre des traitements",RSSI,Ouvert
+R8,Indisponibilité des référents métier pour la recette,Organisationnel,Moyenne,Moyen,Moyen,"Planification anticipée, engagement formalisé des métiers",Chef de projet,Ouvert

@@ -1,0 +1,31 @@
+Issue Type,Summary,Description,Epic Name,Epic Link,Priority,Story Points,Sprint,Labels
+Epic,Cadrage & architecture,Cadrage du projet et conception de l'architecture IAM,Cadrage & architecture,,Highest,,,cadrage
+Epic,Socle Entra ID & annuaire,Mise en place du socle d'identités Entra ID,Socle Entra ID & annuaire,,Highest,,,socle
+Epic,Intégration SSO,Intégration des applications en SSO,Intégration SSO,,High,,,sso
+Epic,MFA & accès conditionnel,Déploiement du MFA et des politiques d'accès,MFA & accès conditionnel,,High,,,mfa
+Epic,Conduite du changement,"Communication, formation, adoption",Conduite du changement,,Medium,,,change
+Epic,Recette & mise en production,Validation et déploiement en production,Recette & mise en production,,High,,,prod
+Epic,Transition vers le Run,Transfert de l'exploitation (ITIL),Transition vers le Run,,Medium,,,run
+Story,Recueillir les besoins des parties prenantes,"Organiser des ateliers avec DSI, RSSI et métiers",,Cadrage & architecture,High,5,Sprint 1,cadrage
+Story,Rédiger la charte et la note de cadrage,"Formaliser objectifs, périmètre, organisation",,Cadrage & architecture,High,3,Sprint 1,cadrage
+Story,Concevoir l'architecture IAM cible,"Définir l'architecture Entra ID, SSO, MFA, accès conditionnel",,Cadrage & architecture,Highest,8,Sprint 1,archi
+Story,Configurer le tenant Entra ID,Paramétrage initial du tenant et des domaines,,Socle Entra ID & annuaire,Highest,5,Sprint 2,socle
+Story,Synchroniser l'annuaire (Entra Connect),Mettre en place la synchronisation des identités,,Socle Entra ID & annuaire,High,8,Sprint 2,socle
+Story,Nettoyer et dé-doublonner l'annuaire,Qualité des données avant synchronisation,,Socle Entra ID & annuaire,Medium,5,Sprint 2,donnees
+Story,Définir les groupes et rôles,Structurer les groupes de sécurité et rôles d'accès,,Socle Entra ID & annuaire,Medium,3,Sprint 3,socle
+Story,Intégrer 5 applications pilotes en SSO,Configurer SAML/OIDC pour le lot pilote,,Intégration SSO,Highest,13,Sprint 3,sso
+Story,Tester le SSO du lot pilote,Recette fonctionnelle avec les référents métier,,Intégration SSO,High,5,Sprint 4,sso
+Story,Intégrer les applications par vagues,Déployer le SSO sur les 40 applications,,Intégration SSO,High,13,Sprint 5,sso
+Story,Documenter les procédures d'intégration SSO,Guide réutilisable pour les futures applications,,Intégration SSO,Low,3,Sprint 5,doc
+Story,Définir les politiques MFA,"Choix des méthodes (app, OTP) et du périmètre",,MFA & accès conditionnel,High,5,Sprint 4,mfa
+Story,Activer le MFA par vagues,Déploiement progressif avec support dédié,,MFA & accès conditionnel,Highest,8,Sprint 6,mfa
+Story,Configurer l'accès conditionnel,Politiques basées sur risque/appareil/localisation,,MFA & accès conditionnel,High,8,Sprint 6,mfa
+Story,Préparer le plan de communication,"Messages, canaux, calendrier de communication",,Conduite du changement,Medium,3,Sprint 4,change
+Story,Créer les supports de formation,"Guides utilisateurs, FAQ, tutoriels MFA",,Conduite du changement,Medium,5,Sprint 5,change
+Story,Former les utilisateurs et le support,Sessions de formation et accompagnement,,Conduite du changement,Medium,5,Sprint 7,change
+Story,Réaliser la recette globale,Validation de bout en bout avant production,,Recette & mise en production,High,8,Sprint 7,prod
+Story,Préparer le plan de rollback,Procédure de retour arrière en cas d'incident,,Recette & mise en production,High,3,Sprint 7,prod
+Story,Mettre en production,Bascule en production par vagues,,Recette & mise en production,Highest,8,Sprint 8,prod
+Story,Rédiger la documentation d'exploitation,"Runbooks, procédures incidents/demandes (ITIL)",,Transition vers le Run,Medium,5,Sprint 8,run
+Story,Transférer l'exploitation au support,"Formation support N1/N2, passation",,Transition vers le Run,Medium,5,Sprint 8,run
+Story,Rédiger le bilan et le REX,Clôture du projet et retour d'expérience,,Transition vers le Run,Low,3,Sprint 8,cloture
